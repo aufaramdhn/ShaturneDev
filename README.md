@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ShaturneDev
 
-## Getting Started
+**ShaturneDev** adalah website portfolio pribadi bertema modern futuristic dengan unsur 3D planet Saturnus. Website ini dibuat sebagai fullstack portfolio menggunakan Next.js, memiliki landing page interaktif, halaman project, contact, serta dashboard admin untuk mengelola konten portfolio.
 
-First, run the development server:
+## Tujuan Project
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Membangun website portfolio yang bukan hanya menampilkan profil dan project, tetapi juga memiliki fitur dashboard seperti CMS sederhana agar data portfolio dapat dikelola secara dinamis.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Konsep Utama
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Tema visual website mengambil inspirasi dari nuansa cinematic, dark futuristic, dan space environment. Hero section menampilkan planet Saturnus 3D sebagai identitas utama brand ShaturneDev.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Fitur Utama
 
-## Learn More
+- Landing page modern
+- Hero section dengan 3D Saturnus
+- About / Mission Profile
+- Skills / Tech Arsenal
+- Projects / Orbit Projects
+- Services
+- Contact form
+- Dashboard admin
+- CRUD projects
+- CRUD skills
+- CRUD services
+- CRUD experience
+- Inbox pesan dari contact form
+- Authentication untuk admin
 
-To learn more about Next.js, take a look at the following resources:
+## Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Kebutuhan | Stack |
+|---|---|
+| Framework | Next.js App Router |
+| Language | TypeScript |
+| Styling | Tailwind CSS |
+| UI Components | shadcn/ui |
+| Animation | Framer Motion |
+| 3D | Three.js, React Three Fiber, Drei |
+| Database | PostgreSQL |
+| ORM | Prisma |
+| Authentication | Auth.js / NextAuth |
+| Validation | Zod |
+| Upload Image | Cloudinary / UploadThing |
+| Deployment | Vercel |
+| Database Hosting | Supabase / Neon |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Dokumen Project
 
-## Deploy on Vercel
+Dokumen pendukung project berada di folder `docs`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `01-design.md`
+- `02-requirements.md`
+- `03-technical-spec.md`
+- `04-database-schema.md`
+- `05-api-spec.md`
+- `06-dashboard-spec.md`
+- `07-project-structure.md`
+- `08-roadmap.md`
+- `09-content-copywriting.md`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Scope MVP
+
+MVP difokuskan pada fitur inti:
+
+1. Landing page portfolio
+2. Hero 3D Saturnus
+3. Section About, Skills, Projects, Services, Contact
+4. Login dashboard
+5. CRUD Projects
+6. CRUD Skills
+7. Contact form masuk ke dashboard
+
+## Catatan Struktur
+
+Project ini menggunakan struktur hybrid:
+
+- Next.js App Router untuk routing
+- Module based architecture untuk logic fitur
+- Natural component grouping untuk UI
+
+Komponen tidak memakai istilah `atoms`, `molecules`, atau `organisms`. Sebagai gantinya digunakan folder:
+
+- `ui`
+- `shared`
+- `layout`
+- `sections`
+- `dashboard`
+- `three`
+
+## Catatan
+
+Project ini bisa dikembangkan bertahap. Versi awal tidak harus terlalu kompleks. Fokus utama adalah tampilan hero yang kuat, struktur code yang rapi, dan dashboard sederhana yang benar-benar berfungsi.

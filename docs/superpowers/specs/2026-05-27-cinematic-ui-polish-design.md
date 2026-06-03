@@ -23,6 +23,13 @@ Gunakan pendekatan **realistic cinematic planet with neon HUD accents**. Saturnu
 - Section publik muncul lembut ketika memasuki viewport menggunakan CSS view-timeline progressive enhancement; tanpa dukungan browser, konten tetap terlihat normal.
 - Menu navigation menjadi kontrol yang benar-benar membuka panel link, bukan button dekoratif.
 
+## Layered Luminous Refinement
+
+- Signal wave menggunakan tiga tingkat intensitas: `ambient` untuk latar section, `feature` untuk preview project dan receiver contact, serta `hero` untuk focal stage.
+- Hero memiliki horizon arcs ganda di atas dan bawah area Saturnus, dengan bright core line dan diffuse bloom agar terasa seperti atmospheric light, bukan outline tipis.
+- Orbit guide hero diperkuat dengan inner glow lembut, sementara service, journey, contact, dan footer hanya mendapatkan peningkatan kontras terukur agar hierarki visual tetap elegan.
+- Treatment baru tidak menambah konten atau mengubah layout; fokusnya pada ketebalan, glow, motion halus, dan keterbacaan.
+
 ## Scope
 
 Included:
@@ -40,6 +47,7 @@ Excluded:
 
 - Saturnus tidak lagi terlihat seperti sphere cyan polos atau ring disk datar.
 - Hero tetap terbaca pada desktop dan mobile, tanpa overlap incoherent.
+- Wave dan horizon arc terlihat luminous pada hero/project tanpa membuat section pendukung bersaing dengan headline.
 - Hover/focus/active states terlihat pada elemen publik yang dapat dioperasikan.
 - Menu dapat dibuka/ditutup dan navigasi dapat dipilih.
 - Reduced motion aman, tanpa membuat Saturn berhenti total.
